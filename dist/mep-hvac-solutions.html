@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Expert Goods and Services (EGS) MEP Project Division provides design, planning, turnkey execution, commissioning, and AMC maintenance for MEP, HVAC, and Fire Fighting systems in South India.">
+  <meta property="og:title" content="MEP, HVAC & Fire Fighting Solutions - Expert Goods and Services (EGS)">
+  <meta property="og:description" content="Discover our complete engineering solutions from load calculations and MEP designs to safety-driven site execution and 24/7 technical breakdown support.">
+  <meta property="og:image" content="/mep_engineering_hero.png">
+  <meta property="og:url" content="https://expert-goods-and-services.framer.website/mep-hvac-solutions">
+  <link rel="icon" href="/assets/logo-CLusV-30.png" type="image/png">
+  
+  <title>MEP, HVAC & Fire Fighting Solutions - Expert Goods & Services</title>
+  
+  <!-- Premium Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      /* Harmoneous Premium Color Palette */
+      --primary: #0F52BA;        /* Deep Sapphire Blue */
+      --primary-dark: #073B8C;   
+      --primary-light: #4A90E2;  
+      --accent: #00A8E8;         /* Cyan/Sky Blue */
+      --accent-bg: rgba(0, 168, 232, 0.08);
+      --bg-main: #FAFBFC;        
+      --bg-card: rgba(255, 255, 255, 0.85); 
+      --border-card: rgba(15, 82, 186, 0.08);
+      --text-dark: #1E293B;      
+      --text-muted: #64748B;     
+      --text-light: #FFFFFF;
+      --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.03);
+      --shadow-md: 0 12px 30px rgba(15, 82, 186, 0.05);
+      --shadow-lg: 0 20px 40px rgba(15, 82, 186, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* --- PREMIUM STICKY GLASSMORPHIC NAVBAR --- */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(15, 82, 186, 0.06);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    header.scrolled {
+      padding: 8px 0;
+      background: rgba(255, 255, 255, 0.95);
+      box-shadow: var(--shadow-md);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 24px;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .logo-link {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      gap: 12px;
+    }
+
+    .logo-img {
+      height: 38px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .logo-text {
+      font-family: 'Outfit', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      letter-spacing: -0.5px;
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 500;
+      font-size: 15px;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--primary);
+      transition: var(--transition);
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--primary);
+    }
+
+    .nav-link:hover::after, .nav-link.active::after {
+      width: 100%;
+    }
+
+    .nav-btn {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: var(--text-light);
+      padding: 10px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(15, 82, 186, 0.2);
+      transition: var(--transition);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(15, 82, 186, 0.3);
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--text-dark);
+    }
+
+    /* --- HERO AREA --- */
+    .hero-section {
+      position: relative;
+      padding: 200px 0 140px;
+      background: linear-gradient(to bottom, rgba(10, 25, 47, 0.95), rgba(15, 82, 186, 0.85)),
+                  url('/mep_engineering_hero.png');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: var(--text-light);
+    }
+
+    .hero-content {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+      opacity: 0;
+      transform: translateY(35px);
+      animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .hero-title {
+      font-size: 56px;
+      line-height: 1.15;
+      letter-spacing: -1px;
+      margin-bottom: 24px;
+      color: #FFFFFF;
+      text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-subtitle {
+      font-size: 24px;
+      color: var(--accent);
+      margin-bottom: 20px;
+      font-weight: 600;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    .hero-desc {
+      font-size: 18px;
+      color: #E2E8F0;
+      margin-bottom: 40px;
+      line-height: 1.7;
+      max-width: 750px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #0077b6);
+      color: var(--text-light);
+      padding: 16px 36px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(0, 168, 232, 0.3);
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0, 168, 232, 0.55);
+      background: linear-gradient(135deg, #0077b6, var(--accent));
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      color: var(--text-light);
+      padding: 16px 36px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    /* --- OVERVIEW SECTION --- */
+    .overview-section {
+      padding: 80px 0;
+      background-color: #FFFFFF;
+    }
+
+    .overview-card {
+      background: linear-gradient(135deg, #F8FAFC, #EFF6FF);
+      border: 1px solid rgba(15, 82, 186, 0.1);
+      border-radius: 20px;
+      padding: 48px;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .overview-card p {
+      font-size: 18px;
+      color: var(--text-dark);
+      line-height: 1.8;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    /* --- TWO COLUMN SECTION STYLES --- */
+    .split-section {
+      padding: 100px 0;
+    }
+
+    .split-section.alt {
+      background-color: #FFFFFF;
+    }
+
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    
+    .split-grid.reverse .split-content {
+      order: 2;
+    }
+    .split-grid.reverse .split-image {
+      order: 1;
+    }
+
+    .section-tag {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 38px;
+      color: var(--text-dark);
+      margin-bottom: 24px;
+      line-height: 1.2;
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      line-height: 1.7;
+    }
+
+    .image-wrapper {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .image-wrapper img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.7s ease;
+    }
+    
+    .image-wrapper:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Design & Planning Features Grid */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .feature-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(15, 82, 186, 0.2);
+    }
+
+    .feature-icon {
+      color: var(--accent);
+      background: var(--accent-bg);
+      padding: 10px;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    .feature-card h4 {
+      font-size: 16px;
+      margin-bottom: 4px;
+      color: var(--text-dark);
+    }
+
+    /* Project Execution Timeline */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .timeline-item {
+      display: flex;
+      gap: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      padding: 24px;
+      border-radius: 16px;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .timeline-item:hover {
+      transform: translateX(10px);
+      border-color: var(--primary);
+    }
+
+    .timeline-num {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--primary);
+      background: rgba(15, 82, 186, 0.08);
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+
+    .timeline-item h4 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    .timeline-item p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* Safety List */
+    .safety-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .safety-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: var(--bg-card);
+      padding: 16px 20px;
+      border-radius: 12px;
+      border: 1px solid var(--border-card);
+      font-weight: 600;
+      color: var(--text-dark);
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .safety-item svg {
+      color: #EF4444; /* Safety Red */
+      flex-shrink: 0;
+    }
+
+    /* Why Choose Us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 50px;
+    }
+
+    .why-card {
+      background: var(--bg-card);
+      padding: 32px;
+      border-radius: 16px;
+      border: 1px solid var(--border-card);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      text-align: left;
+    }
+
+    .why-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(15, 82, 186, 0.15);
+      background: #FFFFFF;
+    }
+
+    .why-icon-box {
+      width: 48px;
+      height: 48px;
+      color: var(--primary);
+      margin-bottom: 24px;
+      transition: var(--transition);
+      background: rgba(15, 82, 186, 0.08);
+      padding: 10px;
+      border-radius: 12px;
+    }
+
+    .why-card:hover .why-icon-box {
+      color: var(--text-light);
+      background: var(--primary);
+    }
+
+    .why-card h3 {
+      font-size: 18px;
+      margin-bottom: 12px;
+      color: var(--text-dark);
+    }
+
+    .why-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* --- FOOTER --- */
+    footer {
+      background-color: #0A192F;
+      color: #8892B0;
+      padding: 80px 0 30px;
+      font-size: 14px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    .footer-col h4 {
+      color: var(--text-light);
+      margin-bottom: 24px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .footer-about p {
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      color: #8892B0;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--text-light);
+      padding-left: 6px;
+    }
+
+    .footer-contact p {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 16px;
+    }
+
+    .social-link {
+      color: #8892B0;
+      background-color: rgba(255, 255, 255, 0.03);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .social-link:hover {
+      color: var(--text-light);
+      background-color: var(--primary);
+      transform: translateY(-2px);
+    }
+    
+    /* Reveal Animation Base Class */
+    .scroll-reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: var(--transition);
+    }
+    
+    .scroll-reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* --- RESPONSIVE ADJUSTMENTS --- */
+    @media (max-width: 1024px) {
+      .hero-title { font-size: 42px; }
+      .split-grid { grid-template-columns: 1fr; gap: 40px; }
+      .split-grid.reverse .split-content { order: 1; }
+      .split-grid.reverse .split-image { order: 2; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .feature-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; gap: 20px; text-align: center; }
+      .nav-menu { display: none; }
+      .menu-toggle { display: block; }
+      .hero-buttons { flex-direction: column; }
+    }
+    
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(35px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="/" class="logo-link">
+        <img src="/assets/logo-CLusV-30.png" alt="Expert Goods and Services Logo" class="logo-img">
+        <span class="logo-text">EGS INDIA</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/company.html" class="nav-link">Company</a></li>
+        <li><a href="/#custom-projects" class="nav-link">Projects</a></li>
+        <li><a href="/products.html" class="nav-link">Products</a></li>
+        <li><a href="/#services" class="nav-link">Services</a></li>
+        <li><a href="/offers.html" class="nav-link">Offers</a></li>
+        <li><a href="/support.html" class="nav-link">Support</a></li>
+        <li><a href="/careers.html" class="nav-link">Careers</a></li>
+        <li><a href="/#custom-contact" class="nav-link">Contact</a></li>
+        <li><a href="tel:8589035555" class="nav-btn">Call Support</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Area -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">MEP, HVAC & Fire Fighting Solutions</h1>
+        <h2 class="hero-subtitle">"End-to-End Engineering Solutions from Design to Maintenance"</h2>
+        <p class="hero-desc">Expert Goods & Services provides complete MEP, HVAC and Fire Fighting solutions including design, planning, installation, commissioning, testing and maintenance. Our experienced engineers and project managers ensure every project is executed efficiently, meeting international safety and quality standards.</p>
+        <div class="hero-buttons">
+          <a href="#contact-inquiry" class="btn-primary">
+            Request a Project Quote
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="#contact-inquiry" class="btn-secondary">Schedule a Site Visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview Section -->
+  <section class="overview-section">
+    <div class="container">
+      <div class="overview-card scroll-reveal">
+        <p>Expert launched its dedicated MEP Project Division in 2018 to provide complete Mechanical, Electrical and Plumbing solutions along with HVAC and Fire Fighting systems for commercial, industrial and residential projects.</p>
+        <p>The primary objective of this division is to deliver quality workmanship, dependable systems and exceptional customer satisfaction through professional engineering, efficient project execution and reliable after-sales support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design & Planning Section -->
+  <section class="split-section">
+    <div class="container">
+      <div class="split-grid">
+        <div class="split-content scroll-reveal">
+          <span class="section-tag">Phase 01</span>
+          <h2 class="section-title">Design & Planning</h2>
+          <p class="section-desc">We begin every project with thorough site evaluation, load calculations and detailed engineering designs. Our planning phase ensures that all mechanical, electrical, plumbing and HVAC systems are perfectly integrated, optimizing energy efficiency and minimizing future maintenance requirements.</p>
+          
+          <div class="feature-grid">
+            <!-- Feature 1 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              </div>
+              <div><h4>MEP System Layouts</h4></div>
+            </div>
+            <!-- Feature 2 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+              <div><h4>HVAC Load Calculations</h4></div>
+            </div>
+            <!-- Feature 3 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+              </div>
+              <div><h4>Electrical Schematics</h4></div>
+            </div>
+            <!-- Feature 4 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+              </div>
+              <div><h4>Plumbing & Piping Design</h4></div>
+            </div>
+          </div>
+        </div>
+        <div class="split-image scroll-reveal">
+          <div class="image-wrapper">
+            <img src="/mep_design_planning.png" alt="Engineering blueprints and CAD tools">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Execution Section -->
+  <section class="split-section alt">
+    <div class="container">
+      <div class="split-grid reverse">
+        <div class="split-content scroll-reveal">
+          <span class="section-tag">Phase 02</span>
+          <h2 class="section-title">Project Execution</h2>
+          <p class="section-desc">Our experienced project managers oversee the entire installation process, ensuring that every component is installed safely and correctly. We coordinate with all stakeholders to deliver turnkey solutions on time and within budget, followed by rigorous testing and commissioning before handover.</p>
+          
+          <div class="timeline">
+            <!-- Step 1 -->
+            <div class="timeline-item">
+              <div class="timeline-num">1</div>
+              <div>
+                <h4>Site Preparation & Procurement</h4>
+                <p>Establishing safety protocols and sourcing premium materials.</p>
+              </div>
+            </div>
+            <!-- Step 2 -->
+            <div class="timeline-item">
+              <div class="timeline-num">2</div>
+              <div>
+                <h4>Professional Installation</h4>
+                <p>Executing structural layouts for HVAC, Fire and MEP systems.</p>
+              </div>
+            </div>
+            <!-- Step 3 -->
+            <div class="timeline-item">
+              <div class="timeline-num">3</div>
+              <div>
+                <h4>Testing & Commissioning</h4>
+                <p>Running comprehensive performance and safety checks.</p>
+              </div>
+            </div>
+            <!-- Step 4 -->
+            <div class="timeline-item">
+              <div class="timeline-num">4</div>
+              <div>
+                <h4>Handover & Training</h4>
+                <p>Delivering documentation and operations training to clients.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="split-image scroll-reveal">
+          <div class="image-wrapper">
+            <img src="/mep_project_execution.png" alt="Project Execution on site">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safety First Section -->
+  <section class="split-section">
+    <div class="container">
+      <div class="split-grid">
+        <div class="split-content scroll-reveal">
+          <span class="section-tag" style="color: #EF4444;">Compliance</span>
+          <h2 class="section-title">Safety First</h2>
+          <p class="section-desc">Safety is fully integrated into our work culture. We implement strict safety protocols on all project sites to protect our personnel, clients and the property. We comply with all local and international safety standards.</p>
+          
+          <div class="safety-list">
+            <div class="safety-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              Strict safety protocols on all sites
+            </div>
+            <div class="safety-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              Regular training for all technicians
+            </div>
+            <div class="safety-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              Compliance with international standards
+            </div>
+            <div class="safety-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              Continuous hazard assessment and mitigation
+            </div>
+          </div>
+        </div>
+        <div class="split-image scroll-reveal">
+          <div class="image-wrapper">
+            <img src="/mep_safety_first.png" alt="Safety first in MEP projects">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- After Sales Service Section -->
+  <section class="split-section alt">
+    <div class="container">
+      <div class="split-grid reverse">
+        <div class="split-content scroll-reveal">
+          <span class="section-tag">Lifelong Care</span>
+          <h2 class="section-title">After Sales Service & Maintenance</h2>
+          <p class="section-desc">To ensure the longevity and efficiency of your systems, we offer comprehensive Annual Maintenance Contracts (AMC) and rapid-response repair services. Our dedicated service teams provide ongoing support to keep your operations running smoothly.</p>
+          
+          <div class="feature-grid">
+            <!-- Service 1 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              </div>
+              <div><h4>Comprehensive AMC</h4></div>
+            </div>
+            <!-- Service 2 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 3"></path></svg>
+              </div>
+              <div><h4>Preventive Maintenance</h4></div>
+            </div>
+            <!-- Service 3 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+              </div>
+              <div><h4>Emergency Repairs</h4></div>
+            </div>
+            <!-- Service 4 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+              </div>
+              <div><h4>System Upgrades</h4></div>
+            </div>
+          </div>
+        </div>
+        <div class="split-image scroll-reveal">
+          <div class="image-wrapper">
+            <img src="/mep_after_sales.png" alt="After sales service and maintenance">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Expert MEP Section -->
+  <section class="split-section">
+    <div class="container">
+      <div class="scroll-reveal" style="text-align: center; max-width: 700px; margin: 0 auto 30px;">
+        <h2 class="section-title">Why Choose Expert MEP</h2>
+        <p class="section-desc">We combine premium engineering practices with local speed and multi-brand capacity to deliver absolute reliability.</p>
+      </div>
+      <div class="why-grid">
+        
+        <!-- Card 1 -->
+        <div class="why-card scroll-reveal">
+          <svg class="why-icon-box" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.109A2.25 2.25 0 0 1 12.75 21.5h-1.5a2.25 2.25 0 0 1-2.25-2.263v-.111c0-1.113.285-2.16.786-3.07M14.25 10.5h-.008v-.008h.008v.008Zm-.375 0h-.008v-.008h.008v.008Zm-.375 0h-.008v-.008h.008v.008Zm-.375 0h-.008v-.008h.008v.008Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.746 3.746 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" /></svg>
+          <h3>Experienced Team</h3>
+          <p>Qualified engineers and skilled technicians with decades of industry experience.</p>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="why-card scroll-reveal">
+          <svg class="why-icon-box" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21" /></svg>
+          <h3>Turnkey Capability</h3>
+          <p>Single-source responsibility for complete design, installation, and commissioning.</p>
+        </div>
+        
+        <!-- Card 3 -->
+        <div class="why-card scroll-reveal">
+          <svg class="why-icon-box" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.83-5.83m0 0a2.999 2.999 0 0 0-4.004-4.004L5.17 11.42a2.652 2.652 0 0 0 3.75 3.75l5.83-5.83Zm-3 1.5.5-.5M12.04 16.5l.5-.5" /></svg>
+          <h3>Quality Workmanship</h3>
+          <p>Use of premium materials and rigorous adherence to engineering best practices.</p>
+        </div>
+        
+        <!-- Card 4 -->
+        <div class="why-card scroll-reveal">
+          <svg class="why-icon-box" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>
+          <h3>Timely Delivery</h3>
+          <p>Efficient project management ensuring completion within the agreed schedule.</p>
+        </div>
+        
+        <!-- Card 5 -->
+        <div class="why-card scroll-reveal">
+          <svg class="why-icon-box" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751A11.959 11.959 0 0 1 12 2.714Z" /></svg>
+          <h3>Safety Assured</h3>
+          <p>Zero-compromise approach to workplace safety and regulatory compliance.</p>
+        </div>
+        
+        <!-- Card 6 -->
+        <div class="why-card scroll-reveal">
+          <svg class="why-icon-box" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.083.185.128.389.128.604v9.75a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V9.115c0-.215.045-.42.128-.604m16.5 0a2.25 2.25 0 0 0-1.957-1.244H5.307A2.25 2.25 0 0 0 3.35 7.267m16.9 1.244-7.032 5.626a1.875 1.875 0 0 1-2.336 0L3.35 8.511m16.9 0v-.244a2.25 2.25 0 0 0-2.25-2.25H5.307a2.25 2.25 0 0 0-2.25 2.25v.244" /></svg>
+          <h3>Reliable Support</h3>
+          <p>Comprehensive after-sales service, AMCs, and emergency technical assistance.</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Anchor Section -->
+  <section class="split-section alt" id="contact-inquiry">
+    <div class="container">
+      <div class="overview-card scroll-reveal" style="background: #FFFFFF; max-width: 800px; border-color: rgba(15, 82, 186, 0.12);">
+        <h3 style="font-size: 26px; color: var(--primary-dark); margin-bottom: 12px;">Initiate a Technical Project Enquiry</h3>
+        <p style="font-size: 16px; color: var(--text-muted); font-weight: 400; margin-bottom: 24px;">Our engineering team is ready to evaluate your architectural plans and perform load calculations. Contact our technical hub directly for quotations.</p>
+        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+          <a href="tel:8589035555" class="btn-primary">Call HVAC Division (Trivandrum)</a>
+          <a href="mailto:info@egsindia.in" class="btn-secondary" style="border-color: var(--primary); color: var(--primary);">Email Technical Blueprints</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark Trust Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-col footer-about">
+          <a href="/" class="logo-link" style="margin-bottom: 20px;">
+            <img src="/assets/logo-CLusV-30.png" alt="Expert Goods and Services Logo" class="logo-img" style="filter: brightness(0) invert(1)">
+            <span class="logo-text" style="color: #FFFFFF">EGS INDIA</span>
+          </a>
+          <p>Expert Goods & Services (EGS) is a premier engineering corporation specialized in high-performance HVAC systems, commercial central cooling, design-to-build ventilation setups, and premium home appliance solutions.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Core Expertise</h4>
+          <ul class="footer-links">
+            <li><a href="/mep-hvac-solutions.html">VRF Systems Installation</a></li>
+            <li><a href="/mep-hvac-solutions.html">Central AC Plant Design</a></li>
+            <li><a href="/mep-hvac-solutions.html">Commercial Ventilation</a></li>
+            <li><a href="/mep-hvac-solutions.html">Accredited HVAC Maintenance</a></li>
+            <li><a href="/mep-hvac-solutions.html">Home Appliance Repairs</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/company.html">Company</a></li>
+            <li><a href="/#custom-projects">Projects</a></li>
+            <li><a href="/products.html">Products</a></li>
+            <li><a href="/#services">Services</a></li>
+            <li><a href="/offers.html">Offers</a></li>
+            <li><a href="/support.html">Support</a></li>
+            <li><a href="/careers.html">Careers</a></li>
+            <li><a href="/#custom-contact">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col footer-contact">
+          <h4>Contact Us</h4>
+          <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <a href="tel:8589035555" style="color: inherit; text-decoration: none;">85890 35555</a>
+          </p>
+          <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <a href="mailto:info@egsindia.in" style="color: inherit; text-decoration: none;">info@egsindia.in</a>
+          </p>
+          <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            Kollam, Kerala, South India
+          </p>
+        </div>
+        
+      </div>
+      
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2015-2026 Expert Goods and Services (EGS India). All Rights Reserved. | Design By Cyberia Softwares Pvt.Ltd</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <a href="#" class="social-link"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+          <a href="#" class="social-link"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+          <a href="#" class="social-link"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Javascript Animations & Interactive Elements -->
+  <script>
+    // 1. Header scroll effect
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('header');
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    // 2. Responsive mobile navigation toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+
+    menuToggle.addEventListener('click', () => {
+      if (navMenu.style.display === 'flex') {
+        navMenu.style.display = 'none';
+      } else {
+        navMenu.style.display = 'flex';
+        navMenu.style.flexDirection = 'column';
+        navMenu.style.position = 'absolute';
+        navMenu.style.top = '100%';
+        navMenu.style.left = '0';
+        navMenu.style.width = '100%';
+        navMenu.style.background = 'rgba(255, 255, 255, 0.98)';
+        navMenu.style.padding = '20px';
+        navMenu.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)';
+        navMenu.style.borderBottom = '1px solid var(--border-card)';
+        navMenu.style.gap = '16px';
+      }
+    });
+
+    // Reset nav visibility on resize
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 768) {
+        navMenu.style.display = 'flex';
+        navMenu.style.flexDirection = 'row';
+        navMenu.style.position = 'static';
+        navMenu.style.boxShadow = 'none';
+        navMenu.style.borderBottom = 'none';
+        navMenu.style.padding = '0';
+      } else {
+        navMenu.style.display = 'none';
+      }
+    });
+
+    // 3. Smooth Fade-in On Scroll (Intersection Observer)
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.scroll-reveal').forEach(el => {
+      revealObserver.observe(el);
+    });
+  </script>
+</body>
+</html>
