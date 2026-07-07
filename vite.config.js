@@ -49,8 +49,12 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: path.resolve('index.html'),
-        about: path.resolve('about.html'),
-        mep: path.resolve('mep-hvac-solutions.html')
+        company: path.resolve('company.html'),
+        mep: path.resolve('mep-hvac-solutions.html'),
+        products: path.resolve('products.html'),
+        offers: path.resolve('offers.html'),
+        support: path.resolve('support.html'),
+        careers: path.resolve('careers.html')
       }
     }
   }

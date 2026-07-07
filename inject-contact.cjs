@@ -233,7 +233,7 @@ const customContactBlock = `
                 </div>
                 <div class="custom-detail">
                   <strong>Phone:</strong>
-                  <span>9995997766, 8943571111</span>
+                  <span>8943312261, 8943571111</span>
                 </div>
                 <div class="custom-detail">
                   <strong>Email:</strong>
@@ -250,7 +250,7 @@ const customContactBlock = `
                 </div>
                 <div class="custom-detail">
                   <strong>Phone:</strong>
-                  <span>9895887755, 9061555444</span>
+                  <span>9995108080</span>
                 </div>
                 <div class="custom-detail">
                   <strong>Email:</strong>

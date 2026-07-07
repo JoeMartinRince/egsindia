@@ -2,6 +2,11 @@
     // Inject the template and styles into the document head
     const styleAndTemplate = `
     <style>
+      /* Hide original duplicate placeholder project section to prevent clutter */
+      .framer-1hlwjv8 {
+          display: none !important;
+      }
+      
       /* Projects Section Styles */
       .custom-projects-section {
           width: 100%;
@@ -228,82 +233,25 @@
         }
     };
 
-    // Function to inject the Projects link into the navbar
-    const injectProjectsNavLink = () => {
-        // Look for all 'Services' links in the navbars
-        const servicesLinks = document.querySelectorAll('a[href="./service"], a[href="/#services"], a[href="/service"]');
-        
-        servicesLinks.forEach(servicesLink => {
-            // Make sure we have a parent container to clone
-            if (!servicesLink.parentNode) return;
-            const parentContainer = servicesLink.parentNode;
-            const grandParent = parentContainer.parentNode;
-            if (!grandParent) return;
-
-            // Check if we already injected Projects here
-            const existingProjects = grandParent.querySelector('a[href="./#custom-projects"], a[href="/#custom-projects"]');
-            if (existingProjects) return; // Already injected in this menu
-
-            // Clone the 'Services' container
-            const projectsContainer = parentContainer.cloneNode(true);
-            
-            // Fix the link href
-            const aTag = projectsContainer.querySelector('a');
-            if (aTag) {
-                aTag.href = window.location.pathname.includes('index.html') || window.location.pathname === '/' ? "./#custom-projects" : "/#custom-projects";
-                
-                // Fix the text carefully to preserve Framer styling elements
-                const pTags = aTag.querySelectorAll('p.framer-text, span, h1, h2, h3, h4, h5, h6');
-                let foundText = false;
-                pTags.forEach(node => {
-                    if (!foundText && node.textContent.trim() === 'Services') {
-                        node.textContent = 'Projects';
-                        foundText = true;
-                    }
-                });
-                
-                // Fallback for direct text node
-                if (!foundText) {
-                    for (const child of aTag.childNodes) {
-                        if (child.nodeType === Node.TEXT_NODE && child.textContent.trim() === 'Services') {
-                            child.textContent = child.textContent.replace('Services', 'Projects');
-                            foundText = true;
-                            break;
-                        }
-                    }
-                }
-            }
-            
-            // Insert it before Services
-            grandParent.insertBefore(projectsContainer, parentContainer);
-        });
-    };
-
     // Run on DOMContentLoaded
     document.addEventListener('DOMContentLoaded', () => {
         injectProjectsSection();
-        injectProjectsNavLink();
         
-        // Re-check safely with a MutationObserver to ensure React hasn't wiped our injected section/link
+        // Re-check safely with a MutationObserver to ensure React hasn't wiped our injected section
         const observer = new MutationObserver(() => {
             if (!document.getElementById('custom-projects')) {
                 injectProjectsSection();
             }
-            injectProjectsNavLink();
         });
         observer.observe(document.body, { childList: true, subtree: true });
     });
     
     // Also inject immediately just in case
     injectProjectsSection();
-    setTimeout(injectProjectsNavLink, 100);
-    setTimeout(injectProjectsNavLink, 500);
-    setTimeout(injectProjectsNavLink, 1500);
     
     // And on window load
     window.addEventListener('load', () => {
         injectProjectsSection();
-        injectProjectsNavLink();
     });
 
 })();
